@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-12-25 23:01:56",
+  "summary": {
+    "total_tests": 10,
+    "passed_tests": 5,
+    "failed_tests": 5,
+    "success_rate": "50.0%"
+  },
+  "test_results": {
+    "config_loading": true,
+    "device_detection": true,
+    "app_initialization": true,
+    "audio_capture": true,
+    "transcription": false,
+    "output_format": false,
+    "graceful_shutdown": true,
+    "latency_check": false,
+    "memory_check": false,
+    "error_handling": false
+  },
+  "errors": [],
+  "recommendations": [
+    "确保在测试期间播放了包含语音的音频内容",
+    "考虑使用更快的模型或GPU加速以改善延迟"
+  ]
+}

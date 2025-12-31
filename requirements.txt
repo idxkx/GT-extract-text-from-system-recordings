@@ -1,0 +1,12 @@
+# 核心依赖
+PyAudioWPatch>=0.2.12
+faster-whisper>=1.0.0
+silero-vad>=5.1
+pyyaml>=6.0
+numpy>=1.24.0
+websockets>=12.0
+
+# 开发依赖
+pytest>=7.0.0
+pytest-mock>=3.10.0
+hypothesis>=6.0.0

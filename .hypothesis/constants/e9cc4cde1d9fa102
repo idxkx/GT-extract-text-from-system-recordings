@@ -1,0 +1,4 @@
+# file: C:\Users\getia\Documents\kiro_project\GT-extract-text-from-system-recordings\src\audio\vad.py
+# hypothesis_version: 6.148.7
+
+[-1.0, 0.0, 0.5, 1.0, 256, 512, 8000, 16000, 'Silero VAD 模型加载成功', 'VAD 状态已重置', '_model', '_utils', '_vad_iterator', 'silero_vad', 'snakers4/silero-vad']

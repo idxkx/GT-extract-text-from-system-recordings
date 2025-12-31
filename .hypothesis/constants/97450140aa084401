@@ -1,0 +1,4 @@
+# file: C:\Users\getia\Documents\kiro_project\GT-extract-text-from-system-recordings\src\config.py
+# hypothesis_version: 6.148.7
+
+[0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 16000, 65535, '; ', 'audio', 'base', 'channels', 'compute_type', 'console', 'cpu', 'cuda', 'device', 'device_index', 'duration', 'enabled', 'file_path', 'float16', 'float32', 'int8', 'language', 'large-v2', 'large-v3', 'local_files_only', 'medium', 'model', 'model_path', 'output', 'overlap', 'r', 'sample_rate', 'segment', 'size', 'small', 'threshold', 'tiny', 'utf-8', 'vad', 'w', 'websocket_port', '分段时长必须在 1.5-3.0 秒范围内', '文件路径不能为空字符串', '配置加载失败', '配置文件保存失败', '配置文件解析失败', '配置验证失败', '重叠时长不能为负数', '重叠时长必须小于分段时长', '音频声道数必须为 1 或 2', '音频设备索引不能为负数', '音频采样率必须大于 0']

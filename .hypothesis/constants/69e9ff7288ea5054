@@ -1,0 +1,4 @@
+# file: C:\Users\getia\Documents\kiro_project\GT-extract-text-from-system-recordings\src\models.py
+# hypothesis_version: 6.148.7
+
+[0.5, 2.0, 101, 102, 103, 201, 202, 203, 301, 302, 303, 401, 402, 403, 501, 502, 16000, 'base', 'cpu', 'critical', 'cuda', 'error', 'float16', 'float32', 'int8', 'large-v2', 'large-v3', 'medium', 'small', 'tiny', 'warning']
